@@ -1,6 +1,14 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { ArrowRight, Brain, Terminal, Zap, Github } from "lucide-react"
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Docs — Context Engineering for AI Coding Tools",
+  description:
+    "ContextKit documentation: set up AGENTS.md, path-scoped Markdown standards, spec-driven goals, and quality gates for Claude Code, Codex, Cursor, and Copilot.",
+  alternates: { canonical: "/docs" },
+}
 
 
 export default function DocsPage() {
@@ -40,7 +48,7 @@ export default function DocsPage() {
             <Brain className="h-6 w-6 text-primary mb-3" />
             <p className="font-semibold mb-1 group-hover:text-primary transition-colors">Core Concepts</p>
             <p className="text-sm text-muted-foreground">
-              Understand how context engineering works and the MD-First development approach.
+              Understand how context engineering works and spec-driven development with Markdown.
             </p>
           </Link>
 

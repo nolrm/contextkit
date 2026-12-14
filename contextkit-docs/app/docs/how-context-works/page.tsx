@@ -409,12 +409,12 @@ context_budget_lines: 400   # default`}</pre>
         </Link>
 
         <Link
-          href="/docs/md-first"
+          href="/docs/spec-driven-development"
           className="group flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
         >
           <div className="text-right">
             <div className="text-[10px] uppercase tracking-wider font-semibold text-muted-foreground">Next</div>
-            <div className="text-sm font-medium">MD-First Development</div>
+            <div className="text-sm font-medium">Spec-Driven Development</div>
           </div>
           <div className="w-8 h-8 rounded-full border border-border flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all">
             <ArrowRight className="h-3.5 w-3.5" />

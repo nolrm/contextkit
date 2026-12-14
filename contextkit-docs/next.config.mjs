@@ -12,6 +12,8 @@ const nextConfig = {
       { source: '/docs/squad', destination: '/docs/goal', permanent: true },
       { source: '/docs/spec', destination: '/docs/goal', permanent: true },
       { source: '/docs/ci-squad', destination: '/docs/goal', permanent: true },
+      // MD-First was renamed to match the search term people actually use.
+      { source: '/docs/md-first', destination: '/docs/spec-driven-development', permanent: true },
     ]
   },
 }

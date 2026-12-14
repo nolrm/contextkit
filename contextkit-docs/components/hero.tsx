@@ -11,7 +11,7 @@ export function Hero() {
           {/* Pill badge */}
           <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm text-primary">
             <Sparkles className="h-3 w-3" />
-            ContextKit 2.0 — Context Engineering for AI Coding Tools
+            Context Engineering for AI Coding Tools — AGENTS.md + Spec-Driven Markdown
           </div>
 
           {/* Headline */}

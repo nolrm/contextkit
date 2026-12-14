@@ -8,7 +8,7 @@ const pages: { path: string; changeFrequency: 'weekly' | 'monthly'; priority: nu
   { path: '/docs/platform-examples', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/docs/project-structure', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/docs/how-context-works', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/docs/md-first', changeFrequency: 'monthly', priority: 0.6 },
+  { path: '/docs/spec-driven-development', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/docs/commands', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/docs/slash-commands', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/docs/goal', changeFrequency: 'monthly', priority: 0.8 },

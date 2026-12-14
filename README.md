@@ -1,8 +1,8 @@
 # ContextKit
 
-> Better project context for your AI coding tools
+> Context engineering for AI coding tools — one `AGENTS.md`, Markdown standards, and spec-driven goals
 
-ContextKit gives your AI assistants (Claude Code, Codex, Cursor, Copilot, Gemini, OpenCode, Aider, Continue, Windsurf) your project's conventions through plain markdown files: one canonical `AGENTS.md`, a short always-loaded index, topic standards that load only where they apply, quality-gate git hooks, and five small skills.
+ContextKit gives your AI coding agents (Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Aider, Continue, Windsurf) your project's conventions through plain Markdown files: one canonical `AGENTS.md`, a short always-loaded index, topic standards that load only where they apply, quality-gate git hooks, and five small skills.
 
 **[Read the full documentation](https://contextkit-docs.vercel.app/)** · **[How context works](https://contextkit-docs.vercel.app/docs/how-context-works)**
 
@@ -19,6 +19,12 @@ ContextKit gives your AI assistants (Claude Code, Codex, Cursor, Copilot, Gemini
 - **Five skills** — `/ck`, `/doc`, `/learn`, plus the `/goal` and `/headline` add-ons.
 
 Update your `.md` standards as your project evolves; every session after picks up the change.
+
+### Spec-driven, without the framework
+
+ContextKit is Markdown-first: the spec is written before the code and stays the source of truth. Long tasks start from a one-page `/goal` file with checkable outcomes; pages and components get a `.md` spec next to their code; `/doc` keeps them in step as the code changes.
+
+Full spec-driven development (SDD) frameworks like GitHub Spec Kit, Kiro, or OpenSpec run a multi-step spec → plan → tasks pipeline, and Kiro is a separate IDE. ContextKit is lighter: plain files your existing AI tools already read through `AGENTS.md`, plus quality gates. [Read more →](https://contextkit-docs.vercel.app/docs/spec-driven-development)
 
 ## Multi-Platform Support
 
@@ -277,6 +283,7 @@ Hooks are optional and can be skipped with `ck install --no-hooks`.
 ## Key Features
 
 - 🧠 **Context Engineering** - One canonical `AGENTS.md`, a short index, and path-scoped standards
+- 📐 **Spec-Driven Development** - Markdown specs and `/goal` files written before the code, kept next to it
 - 🔍 **Smart Analysis** - `/ck setup` writes standards content based on your codebase
 - 🌍 **Project Agnostic** - Node.js (React, Vue, etc.), Python, Rust, Go, PHP, Ruby, Java, Kotlin, Swift, .NET/C#, monorepos—any project type
 - 🤖 **Multi-Platform** - Works with Claude Code, Codex, Cursor, Copilot, Gemini, OpenCode, Aider, Continue, Windsurf

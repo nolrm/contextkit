@@ -3,6 +3,8 @@
 ## Primary Topics
 
 - context-engineering
+- agents-md
+- spec-driven-development
 - ai-context
 - ai-development-tools
 - markdown-standards
@@ -10,6 +12,8 @@
 
 ## Platform Support
 
+- claude-code
+- codex
 - cursor-ai
 - claude-anthropic
 - aider

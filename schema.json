@@ -9,8 +9,8 @@
     "price": "0",
     "priceCurrency": "USD"
   },
-  "softwareVersion": "0.9.4",
-  "description": "Context Engineering for AI Development - Give your AI assistants structured context through markdown files. Works with Cursor, Claude, VS Code Copilot, Aider, Continue.dev, and more.",
+  "softwareVersion": "2.1.2",
+  "description": "Context engineering and spec-driven development for AI coding tools — one canonical AGENTS.md, Markdown standards that load only where they apply, quality gates, and five skills. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, and more.",
   "author": {
     "@type": "Person",
     "name": "Marlon Maniti",
@@ -27,7 +27,12 @@
     "project-standards",
     "markdown-standards",
     "ai-assistant",
-    "contextkit"
+    "contextkit",
+    "agents-md",
+    "spec-driven-development",
+    "claude-code",
+    "codex",
+    "github-copilot"
   ],
   "downloadUrl": "https://www.npmjs.com/package/@nolrm/contextkit",
   "repository": {

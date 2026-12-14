@@ -18,7 +18,7 @@ const docsNav = [
     title: "Core Concepts",
     items: [
       { title: "How Context Works", href: "/docs/how-context-works" },
-      { title: "MD-First Development", href: "/docs/md-first" },
+      { title: "Spec-Driven Development", href: "/docs/spec-driven-development" },
     ],
   },
   {

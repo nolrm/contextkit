@@ -4,7 +4,7 @@ import React, { useEffect } from "react"
 import Link from "next/link"
 import { ChevronRight, ArrowLeft, ArrowRight } from "lucide-react"
 
-export default function MdFirstPage() {
+export default function SpecDrivenDevelopmentPage() {
   const headings = [
     { id: 'why', text: 'Why Markdown First?' },
     { id: 'goal', text: 'Start With a Goal File' },
@@ -44,16 +44,22 @@ export default function MdFirstPage() {
       <nav className="flex items-center gap-1.5 text-sm text-muted-foreground">
         <span>Core Concepts</span>
         <ChevronRight className="h-3.5 w-3.5" />
-        <span className="text-primary font-medium">MD-First Development</span>
+        <span className="text-primary font-medium">Spec-Driven Development</span>
       </nav>
 
       <div className="space-y-3">
-        <h1 className="scroll-m-20 text-4xl font-bold tracking-tight">MD-First Development</h1>
+        <h1 className="scroll-m-20 text-4xl font-bold tracking-tight">Spec-Driven Development with Markdown</h1>
         <p className="text-lg text-muted-foreground leading-relaxed">
           Write the markdown before the code. A long task starts with a goal file; every page and
           component gets a <code className="rounded bg-muted px-1 font-mono text-xs">.md</code> spec living
           alongside the code it describes; and <code className="rounded bg-muted px-1 font-mono text-xs">/doc</code> keeps
           those docs in step once the code changes.
+        </p>
+        <p className="text-muted-foreground leading-relaxed">
+          This is spec-driven development in plain Markdown: the spec is written first and stays the source of
+          truth. Unlike a full SDD framework such as GitHub Spec Kit or Kiro, there is no IDE to adopt and no
+          multi-step pipeline — just files your AI coding tools already read through{" "}
+          <code className="rounded bg-muted px-1 font-mono text-xs">AGENTS.md</code>.
         </p>
       </div>
 
