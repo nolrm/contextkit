@@ -123,3 +123,58 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Guide articles (/guides/[slug]): Markdown rendered by marked */
+@layer components {
+  .guide-prose {
+    @apply text-base leading-7 text-foreground/90;
+  }
+  .guide-prose h1 {
+    @apply text-4xl font-bold tracking-tight text-foreground mb-3;
+  }
+  .guide-prose h2 {
+    @apply text-2xl font-semibold tracking-tight text-foreground mt-10 mb-4 scroll-mt-20;
+  }
+  .guide-prose h3 {
+    @apply text-lg font-semibold text-foreground mt-8 mb-3;
+  }
+  .guide-prose p {
+    @apply my-4;
+  }
+  .guide-prose .guide-byline {
+    @apply text-sm text-muted-foreground mt-0 mb-8;
+  }
+  .guide-prose a {
+    @apply text-primary underline-offset-4 hover:underline;
+  }
+  .guide-prose ul {
+    @apply list-disc pl-6 my-4 space-y-2;
+  }
+  .guide-prose ol {
+    @apply list-decimal pl-6 my-4 space-y-2;
+  }
+  .guide-prose strong {
+    @apply font-semibold text-foreground;
+  }
+  .guide-prose :not(pre) > code {
+    @apply rounded bg-muted px-1.5 py-0.5 font-mono text-sm;
+  }
+  .guide-prose pre {
+    @apply rounded-lg border border-border bg-muted/40 p-4 my-5 overflow-x-auto text-sm leading-6;
+  }
+  .guide-prose pre code {
+    @apply font-mono;
+  }
+  .guide-prose table {
+    @apply w-full text-sm my-6 border border-border;
+  }
+  .guide-prose th {
+    @apply text-left font-semibold bg-muted/50 px-3 py-2 border-b border-border;
+  }
+  .guide-prose td {
+    @apply px-3 py-2 border-b border-border/50 align-top;
+  }
+  .guide-prose blockquote {
+    @apply border-l-2 border-primary pl-4 text-muted-foreground my-5;
+  }
+}

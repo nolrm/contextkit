@@ -2,8 +2,8 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Github, Package } from "lucide-react"
 import { Logo } from "./logo"
+import { VERSION } from "@/lib/site"
 
-const VERSION = "v0.13.0"
 
 export function Header() {
   return (
@@ -24,6 +24,9 @@ export function Header() {
             <Link href="/docs/platform-examples" className="transition-colors hover:text-foreground/80 text-foreground/60">
               Examples
             </Link>
+            <Link href="/guides" className="transition-colors hover:text-foreground/80 text-foreground/60">
+              Guides
+            </Link>
 
           </nav>
         </div>
@@ -40,7 +43,7 @@ export function Header() {
               <span className="sr-only">npm</span>
             </Link>
           </Button>
-          <span className="text-xs text-muted-foreground font-mono px-2">{VERSION}</span>
+          <span className="text-xs text-muted-foreground font-mono px-2">v{VERSION}</span>
         </div>
       </div>
     </header>

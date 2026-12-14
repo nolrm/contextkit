@@ -4,6 +4,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { StructuredContextFiles } from "@/components/structured-context-files"
 import { TrustedBy } from "@/components/trusted-by"
+import { jsonLdScript, softwareApplicationJsonLd, websiteJsonLd } from "@/lib/structured-data"
 
 export default function Home() {
   return (
@@ -16,6 +17,11 @@ export default function Home() {
         <TrustedBy />
       </main>
       <Footer />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(websiteJsonLd()) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(softwareApplicationJsonLd()) }}
+      />
     </div>
   )
 }

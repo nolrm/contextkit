@@ -2,13 +2,14 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { ArrowRight, Brain, Terminal, Zap, Github } from "lucide-react"
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/page-metadata"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Docs — Context Engineering for AI Coding Tools",
   description:
     "ContextKit documentation: set up AGENTS.md, path-scoped Markdown standards, spec-driven goals, and quality gates for Claude Code, Codex, Cursor, and Copilot.",
-  alternates: { canonical: "/docs" },
-}
+  path: "/docs",
+})
 
 
 export default function DocsPage() {

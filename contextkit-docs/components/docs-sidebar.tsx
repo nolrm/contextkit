@@ -40,6 +40,15 @@ const docsNav = [
       { title: "Troubleshooting", href: "/docs/troubleshooting" },
     ],
   },
+  {
+    title: "Guides",
+    items: [
+      { title: "All guides", href: "/guides" },
+      { title: "AGENTS.md vs CLAUDE.md", href: "/guides/agents-md-vs-claude-md" },
+      { title: "Writing AGENTS.md", href: "/guides/how-to-write-agents-md" },
+      { title: "Path-scoped rules", href: "/guides/path-scoped-ai-coding-rules" },
+    ],
+  },
 ]
 
 export function DocsSidebar() {

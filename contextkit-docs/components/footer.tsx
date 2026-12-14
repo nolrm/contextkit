@@ -6,6 +6,9 @@ const resources = [
   { href: "/docs", label: "Documentation" },
   { href: "/docs/quick-start", label: "Quick Start" },
   { href: "/docs/platform-examples", label: "Examples" },
+  { href: "/guides", label: "Guides" },
+  { href: "/guides/agents-md-vs-claude-md", label: "AGENTS.md vs CLAUDE.md" },
+  { href: "/guides/share-ai-coding-rules-claude-cursor-copilot", label: "Share rules across AI tools" },
 ]
 
 const community = [

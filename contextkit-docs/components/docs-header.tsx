@@ -25,6 +25,9 @@ export function DocsHeader() {
           <Link href="/docs/platform-examples" className="text-muted-foreground hover:text-foreground transition-colors">
             Examples
           </Link>
+          <Link href="/guides" className="text-muted-foreground hover:text-foreground transition-colors">
+            Guides
+          </Link>
         </nav>
 
         {/* Search + icons */}
