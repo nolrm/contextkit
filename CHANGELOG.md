@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.2] - 2026-12-15
+
+### Changed
+- **SEO wording** — README tagline, `package.json` description and keywords, `schema.json`, and GitHub topics now lead with context engineering and also name spec-driven development and `AGENTS.md`. README gains a short "Spec-driven, without the framework" section.
+- **Docs site** — `/docs/md-first` is now `/docs/spec-driven-development` (permanent redirect from the old URL). Every docs page now has its own title, description, and canonical URL instead of sharing the homepage title. Root metadata, Open Graph URL, and structured data (`softwareVersion` was `1.0.0`) updated.
+
 ## [2.1.1] - 2026-10-14
 
 ### Fixed
