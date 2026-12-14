@@ -60,13 +60,15 @@ contextkit-docs/
 │   └── use-toast.ts              # Toast notification hook
 │
 ├── lib/                          # Utility functions
+│   ├── guides.ts                 # Guide registry (bodies in content/guides/*.md)
+│   ├── page-metadata.ts          # Per-page title, canonical, Open Graph, Twitter
+│   ├── structured-data.ts        # JSON-LD builders
 │   └── utils.ts                  # Utility functions (cn, etc.)
 │
-├── public/                       # Static assets
-│   ├── images/
-│   │   ├── context-flow.png      # Context engineering flow diagram
-│   │   └── project-structure.png  # Project structure diagram
-│   └── placeholder-*.png          # Placeholder images
+├── public/                       # Static files served as-is
+│   ├── llms.txt                  # Site summary for AI tools
+│   ├── manifest.json
+│   └── robots.txt
 │
 ├── styles/
 │   └── globals.css               # Global CSS styles
