@@ -82,6 +82,7 @@ dist
 # Gatsby files
 .cache/
 public
+!contextkit-docs/public/
 
 # Vuepress build output
 .vuepress/dist

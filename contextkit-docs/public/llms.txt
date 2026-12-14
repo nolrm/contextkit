@@ -1,0 +1,36 @@
+# ContextKit
+
+> Context engineering for AI coding tools. ContextKit is a free, MIT-licensed CLI (npm: @nolrm/contextkit) that gives Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Aider, Continue, and Windsurf your project's conventions through plain Markdown: one canonical AGENTS.md, a short always-loaded index, topic standards that load only for matching paths, pre-push quality gates, and five skills (/ck, /doc, /learn, /goal, /headline).
+
+Install: `npm i -g @nolrm/contextkit`, then `contextkit install` in a repo, then `/ck setup` in your AI tool.
+
+## Docs
+
+- [Quick Start](https://contextkit-docs.vercel.app/docs/quick-start): install and first setup
+- [How context works](https://contextkit-docs.vercel.app/docs/how-context-works): AGENTS.md, the index, and path-scoped standards
+- [Project structure](https://contextkit-docs.vercel.app/docs/project-structure): every file ContextKit writes
+- [Platform examples](https://contextkit-docs.vercel.app/docs/platform-examples): Claude Code, Codex, Cursor, Copilot, Gemini, and more
+- [Slash commands](https://contextkit-docs.vercel.app/docs/slash-commands): /ck, /doc, /learn, /goal, /headline
+- [CLI commands](https://contextkit-docs.vercel.app/docs/commands): ck install, update, check, note
+- [/goal](https://contextkit-docs.vercel.app/docs/goal): spec-driven long tasks
+- [Quality gates](https://contextkit-docs.vercel.app/docs/quality-gates): pre-push and commit-msg hooks
+- [Spec-driven development](https://contextkit-docs.vercel.app/docs/spec-driven-development): Markdown specs without a framework
+- [Monorepo support](https://contextkit-docs.vercel.app/docs/monorepo)
+- [Upgrading to 2.0](https://contextkit-docs.vercel.app/docs/upgrade-2-0)
+- [Troubleshooting](https://contextkit-docs.vercel.app/docs/troubleshooting)
+
+## Guides
+
+- [AGENTS.md vs CLAUDE.md](https://contextkit-docs.vercel.app/guides/agents-md-vs-claude-md): keep rules in AGENTS.md and import it from CLAUDE.md
+- [How to write a good AGENTS.md](https://contextkit-docs.vercel.app/guides/how-to-write-agents-md): what to include, what to leave out, template
+- [Share AI coding rules across Claude Code, Cursor, and Copilot](https://contextkit-docs.vercel.app/guides/share-ai-coding-rules-claude-cursor-copilot)
+- [Path-scoped AI coding rules](https://contextkit-docs.vercel.app/guides/path-scoped-ai-coding-rules): Claude Code paths, Cursor globs, Copilot applyTo
+- [How long should CLAUDE.md or AGENTS.md be?](https://contextkit-docs.vercel.app/guides/keep-claude-md-agents-md-short)
+- [Stop an AI coding agent repeating the same mistake](https://contextkit-docs.vercel.app/guides/stop-ai-agent-repeating-mistakes)
+- [Make AI coding agents run lint and tests before pushing](https://contextkit-docs.vercel.app/guides/make-ai-agent-run-tests-before-push)
+- [Keep an AI coding agent on track during a long task](https://contextkit-docs.vercel.app/guides/keep-ai-agent-on-track-long-task)
+
+## Source
+
+- [GitHub](https://github.com/nolrm/contextkit)
+- [npm](https://www.npmjs.com/package/@nolrm/contextkit)
